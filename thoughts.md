@@ -2,4 +2,8 @@ The program should take in a 'check' file (json format) which is basically a lis
 
 Focusing on Linux right now
 
-identify restart required
+Fix commands:
+identify restart required output? Maybe part of the input?
+
+Check file context:
+identify the file and the 
