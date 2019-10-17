@@ -8,7 +8,7 @@ identify restart required output? Maybe part of the input?
 Check file context:
 identify the file and the 
 
-ScapScan (by input file)
+ScapScan (by Stig)
 -contains data from checkFile
 -handles running the scan
 -produces scapResults object (per stig)
