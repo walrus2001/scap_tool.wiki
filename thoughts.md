@@ -7,3 +7,24 @@ identify restart required output? Maybe part of the input?
 
 Check file context:
 identify the file and the 
+
+ScapScan (by input file)
+-contains data from checkFile
+-handles running the scan
+-produces scapResults object (per stig)
+
+ScapResults (by stig) - struct?
+-contains the results of the ScapScan
+
+CheckInput (by input file)
+-data from input files
+-creates ScapScan objects
+
+resultsOutput (by stig)
+-takes ScapResults object and outputs into different formats
+-ckl, json, xccdf
+
+DebugLog
+-contains the debug data
+-outputs to terminal or file - json or txt?
+
