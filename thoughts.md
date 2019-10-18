@@ -28,3 +28,5 @@ DebugLog
 -contains the debug data
 -outputs to terminal or file - json or txt?
 
+connect over ssh to save results
+send post to http service with results
